@@ -34,7 +34,7 @@
   .nav .brand{display:flex;margin:0 8px 28px} .nav .foot{display:grid;gap:4px;margin-top:auto;font-size:.875rem} .nav .foot a{padding:10px 14px;border-radius:12px;color:rgba(255,255,255,.8);text-decoration:none} .nav .foot a:hover{background:rgba(255,255,255,.08);color:#fff}
   .nav button{display:flex;gap:12px;justify-items:start;align-items:center;min-height:48px;padding:0 14px;border-radius:14px;font-size:.95rem;color:rgba(255,255,255,.82)} .nav .ti{width:auto;height:auto;background:none!important} .nav button:hover{background:rgba(255,255,255,.08)} .nav .on,.nav .on:hover{background:var(--yellow);color:var(--navy-900)} .nav .cnt{position:static;margin-left:auto}
   .main{padding:36px 48px 64px;gap:20px;width:100%} .cols{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px} .cols>div{gap:20px} .cols.even{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .four{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px} .four .input{padding:0 10px;font-size:.9375rem} .seg.fit{justify-self:start;grid-auto-columns:minmax(130px,auto)}
+  .four{grid-template-columns:1.1fr .9fr .8fr 1.35fr;gap:8px} .four .input{padding:0 10px;font-size:.9375rem} .seg.fit{justify-self:start;grid-auto-columns:minmax(130px,auto)}
   .modal-bg{align-items:center;padding:24px} .modal{border-radius:28px;padding:28px;max-height:88dvh}
   .pills{margin:0;padding:2px}
 }
