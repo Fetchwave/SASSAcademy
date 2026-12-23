@@ -1,6 +1,6 @@
 /* Install, notifications, offline and live sync between open tabs */
 const UA = navigator.userAgent;
-const IS_IOS = /iPhone|iPad|iPod/.test(UA) || (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const IS_IOS = /iPhone|iPad|iPod/.test(UA) || (!/Android/.test(UA)&&navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const IS_ANDROID = /Android/.test(UA);
 const IS_APP = matchMedia('(display-mode: standalone)').matches || navigator.standalone===true;
 let installEvt=null, swReg=null;
@@ -17,7 +17,9 @@ async function askNotify(){
 }
 async function notify(title,body,hash='#/today'){
   if(!notifyOn()) return;
-  const r=swReg||await navigator.serviceWorker.ready;
+  /* never wait forever if the browser blocked the offline worker */
+  const r=swReg||await Promise.race([navigator.serviceWorker.ready,new Promise(k=>setTimeout(k,4000))]);
+  if(!r){ toast(title); return; }
   r.showNotification(title,{body,icon:'../assets/icons/icon-192.png',badge:'../assets/icons/badge.png',data:{hash},tag:title});
 }
 /* shrink photos so they fit in browser storage */

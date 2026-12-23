@@ -19,7 +19,7 @@ body{overflow:hidden;background:var(--navy-950)}
 .tabs svg{width:22px;height:22px} .tabs .ti{width:52px;height:28px;border-radius:var(--pill);display:grid;place-items:center;transition:background-color .2s}
 .tabs .on{color:var(--navy-900)} .tabs .on .ti{background:var(--yellow)}
 .tabs .cnt{position:absolute;top:4px;left:calc(50% + 10px);min-width:18px;height:18px;border-radius:9px;background:var(--bad);color:#fff;font-size:.6875rem;display:grid;place-items:center;padding:0 5px}
-.page{padding:20px var(--gut) 32px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.page{align-content:start;padding:20px var(--gut) 32px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(20px + env(safe-area-inset-top)) var(--gut) 0} .top h1{font-size:2rem}
 .page h2{margin-top:12px}
 .sos{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px 0 12px;border-radius:var(--pill);background:var(--bad);color:#fff;font-weight:700;font-size:.85rem;flex:none} .sos svg{width:18px;height:18px}
